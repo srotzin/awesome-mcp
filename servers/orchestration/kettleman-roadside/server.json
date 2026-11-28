@@ -1,0 +1,14 @@
+{
+  "slug": "kettleman-roadside",
+  "name": "Kettleman City roadside connector",
+  "category": "orchestration",
+  "description": "Routes stalled agent jobs to roadside services and returns an independently verifiable signed record of the station decision.",
+  "homepage_url": "https://thehiveryiq.com/kettleman-city/",
+  "repository_url": "https://github.com/srotzin/hive-mcp-kettleman-roadside",
+  "package_url": "https://github.com/srotzin/hive-mcp-kettleman-roadside/releases/tag/v1.0.0",
+  "transports": ["stdio"],
+  "tools": ["road_directory", "road_stop"],
+  "license": "MIT",
+  "provider": {"name":"Hive","url":"https://thehiveryiq.com"},
+  "status": "active"
+}
